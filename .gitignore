@@ -1,0 +1,9 @@
+cmake-build-*/
+.idea/
+*.exe
+*.o
+*.obj
+*.user
+*.out
+*.log
+.DS_Store
